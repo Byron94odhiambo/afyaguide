@@ -1,0 +1,7 @@
+{
+  "name": "AfyaGuide: Maternal Health Assistant",
+  "description": "An AI-powered clinical decision support tool for Community Health Workers in rural Kenya, specialized in maternal health and risk stratification.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
